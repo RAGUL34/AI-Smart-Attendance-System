@@ -1,0 +1,11 @@
+Requirements:
+
+Flask
+Flask-WTF
+Flask-SQLAlchemy
+opencv-python
+numpy
+pandas
+openpyxl
+reportlab
+face-recognition
